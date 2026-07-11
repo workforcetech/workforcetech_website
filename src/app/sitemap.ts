@@ -6,6 +6,8 @@ import { caseStudies } from "@/lib/data/case-studies";
 import { jobs } from "@/lib/data/jobs";
 import { insights } from "@/lib/data/insights";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
